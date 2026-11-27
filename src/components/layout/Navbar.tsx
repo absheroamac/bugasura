@@ -10,7 +10,7 @@ import Button from "@/components/ui/Button";
 
 /* ─── Dropdown content ─────────────────────────────────────── */
 
-type DropdownKey = "Platform" | "Solutions" | "Asuras" | "Resources";
+type DropdownKey = "Platform" | "Solutions" | "Automation" | "Asuras" | "Resources";
 
 const dropdownData: Record<DropdownKey, {
   heading: string;
@@ -53,6 +53,21 @@ const dropdownData: Record<DropdownKey, {
     illustration: "/navbar/dropdown/solutions.png",
     illustrationAspect: 2.12,
   },
+  Automation: {
+    heading: "Automation Overview",
+    headingDesc: "Self-healing tests on every screen",
+    headingHref: "/automation",
+    arrow: true,
+    cols: 2,
+    links: [
+      { label: "Features",  desc: "Self-healing runs, live devices, CI",   href: "/automation/features" },
+      { label: "Solutions", desc: "The journeys your industry lives by",   href: "/automation/solutions" },
+      { label: "Readiness", desc: "A verdict on AI-built software",        href: "/automation/readiness" },
+      { label: "Docs",      desc: "Run your tests on our devices",         href: "/automation/docs" },
+    ],
+    illustration: "/asuras/hero-illustration.avif",
+    illustrationAspect: 2.03,
+  },
   Asuras: {
     heading: "Asuras",
     headingHref: "#",
@@ -89,6 +104,7 @@ const dropdownData: Record<DropdownKey, {
 const navLinks: { label: string; href: string; dropdown: boolean; badge: string | null }[] = [
   { label: "Platform",  href: "#", dropdown: true,  badge: null },
   { label: "Solutions", href: "#", dropdown: true,  badge: null },
+  { label: "Automation", href: "#", dropdown: true, badge: null },
   { label: "Asuras",   href: "/asuras", dropdown: false, badge: "Agents" },
   { label: "Pricing",  href: "/pricing", dropdown: false, badge: null },
   { label: "Resources",href: "#", dropdown: true,  badge: null },
@@ -163,7 +179,7 @@ export default function Navbar() {
             </Link>
 
             {/* Centre nav */}
-            <nav className="hidden lg:flex absolute left-1/2 -translate-x-1/2 items-center gap-0.5 px-2 py-1.5 rounded-xl">
+            <nav className="hidden lg:flex absolute left-1/2 -translate-x-1/2 items-center gap-0.5 max-[1399px]:gap-0 px-2 max-[1399px]:px-0 py-1.5 rounded-xl">
               {navLinks.map((link) => {
                 const isActive = activeDropdown === link.label;
                 return (
@@ -175,7 +191,7 @@ export default function Navbar() {
                   >
                     <Link
                       href={link.href}
-                      className="flex items-center gap-1 px-3 py-1.5 rounded-lg font-semibold transition-colors hover:bg-black/5 whitespace-nowrap"
+                      className="flex items-center gap-1 px-3 max-[1399px]:px-2 py-1.5 rounded-lg font-semibold transition-colors hover:bg-black/5 whitespace-nowrap"
                       style={{ fontSize: "14px", color: "var(--dark)", letterSpacing: "-0.01em" }}
                     >
                       {link.label}

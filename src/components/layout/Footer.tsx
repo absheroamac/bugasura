@@ -85,6 +85,8 @@ type CtaConfig = {
   primaryHref: string;
   secondaryLabel: string;
   secondaryHref: string;
+  /** Opens the secondary button in the same tab (for links within the site). */
+  secondarySameTab?: boolean;
 };
 
 const defaultCta: CtaConfig = {
@@ -153,7 +155,7 @@ export default function Footer({ cta }: { cta?: CtaConfig }) {
             <Button href={c.primaryHref} variant="white" className="w-full lg:w-auto justify-center" target="_blank" rel="noopener noreferrer">
               {c.primaryLabel}
             </Button>
-            <Button href={c.secondaryHref} variant="outline-light" className="w-full lg:w-auto justify-center" target="_blank" rel="noopener noreferrer">
+            <Button href={c.secondaryHref} variant="outline-light" className="w-full lg:w-auto justify-center" target={c.secondarySameTab ? undefined : "_blank"} rel="noopener noreferrer">
               {c.secondaryLabel}
             </Button>
           </div>
