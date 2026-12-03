@@ -11,7 +11,8 @@ const nextConfig = {
     return [
       { source: "/automation/features", destination: "/automation#features", permanent: false },
       // Sub-pages are hidden for now; their files are kept. Remove these lines to bring them back.
-      ...["solutions", "readiness", "docs"].map((page) => ({ source: `/automation/${page}`, destination: "/automation", permanent: false })),
+      { source: "/automation/solutions", destination: "/automation#solutions", permanent: false },
+      ...["readiness", "docs"].map((page) => ({ source: `/automation/${page}`, destination: "/automation", permanent: false })),
     ];
   },
   async rewrites() {

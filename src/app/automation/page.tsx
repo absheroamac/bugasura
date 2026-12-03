@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { Camera, Globe, MessageSquareText, MonitorSmartphone, RefreshCw, Repeat2, Server, Smartphone, Tv } from "lucide-react";
+import { Bug, CalendarClock, ChartLine, ClipboardList, GitBranch, Globe, MessageSquareText, MonitorSmartphone, Plug, RadioTower, RefreshCw, Server, Smartphone, SquareTerminal, Tv } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { Heading, BodyText, Eyebrow } from "@/components/ui";
@@ -8,6 +8,7 @@ import AutomationHero from "@/components/sections/automation/AutomationHero";
 import SectionIntro from "@/components/sections/automation/SectionIntro";
 import IconBox, { ACCENTS } from "@/components/sections/automation/IconBox";
 import PlatformShowcase from "@/components/sections/automation/PlatformShowcase";
+import IndustryJourneys from "@/components/sections/automation/IndustryJourneys";
 import { TYPE } from "@/components/sections/automation/type";
 import { AUTOMATION_APP, TALK_TO_US } from "@/lib/automation";
 
@@ -41,8 +42,23 @@ const leadFeatures = [
 ];
 
 const moreFeatures = [
-  { Icon: Camera, accent: "gray" as const, title: "Evidence on every step", body: "Screenshots, video & logs captured automatically for each step." },
-  { Icon: Repeat2, accent: "blue" as const, title: "One closed loop", body: "Author → run → report → tracker-ready bug, with evidence attached." },
+  { Icon: RadioTower,     accent: "orange" as const, title: "Live device runs & Lab", body: "A shared lab of browsers, phones and TVs — routed on demand, streamed live, auto-recorded." },
+  { Icon: Bug,            accent: "gray" as const,   title: "Bugs, filed for you",    body: "Any failed step becomes a tracker-ready bug with steps-to-reproduce and evidence attached." },
+  { Icon: GitBranch,      accent: "red" as const,    title: "Code & Git",             body: "Open the editor, save to your framework, push to GitHub or Bitbucket." },
+  { Icon: ClipboardList,  accent: "blue" as const,   title: "Tests & Runs",           body: "Per-step reports — screenshots, timing and the exact failing step." },
+  { Icon: CalendarClock,  accent: "blue" as const,   title: "Schedules",              body: "Nightly regressions, pre-release smoke checks, or your own cron." },
+  { Icon: ChartLine,      accent: "red" as const,    title: "Insights",               body: "Flaky, slow and failing scenarios surface automatically with trends." },
+  { Icon: Plug,           accent: "gray" as const,   title: "Integrations",           body: "Git, Bitbucket, Jira, Slack and GitHub — wired into the run loop." },
+  { Icon: SquareTerminal, accent: "orange" as const, title: "CLI & CI",               body: "The same engine from your terminal or pipeline — fully scriptable." },
+];
+
+const loop = [
+  { title: "Author", body: "Describe the flow in plain English." },
+  { title: "Heal",   body: "Locators re-match by intent when the UI shifts." },
+  { title: "Run",    body: "Real browsers, devices and TVs — live." },
+  { title: "Report", body: "Per-step evidence: screenshots, timing, logs." },
+  { title: "Bug",    body: "Failures become tracker-ready bugs with proof." },
+  { title: "Ship",   body: "Pushed to Jira, GitHub or Slack — loop closed." },
 ];
 
 const stats = [
@@ -86,41 +102,65 @@ export default function AutomationPage() {
         </div>
       </AutomationHero>
 
-      {/* WHY TEAMS SWITCH */}
+      {/* HOW IT WORKS */}
+      <section id="how-it-works" style={{ padding: "clamp(48px, 8vw, 80px) clamp(20px, 6vw, 80px)" }}>
+        <SectionIntro
+          eyebrow="How it works"
+          title={<>From plain English to a filed bug&nbsp;— one loop.</>}
+          body="No stitching tools together: the whole cycle lives in one place."
+        />
+        <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4" style={{ listStyle: "none" }}>
+          {loop.map((step, i) => (
+            <li key={step.title} style={{ background: "#ffffff", border: "1px solid var(--hairline)", borderRadius: 24, padding: 28 }}>
+              <p style={{ fontFamily: "'Clash Grotesk', sans-serif", fontWeight: 600, fontSize: 24, lineHeight: 1, marginBottom: 20 }}>
+                <span style={{ color: "#E52727" }}>{String(i + 1).padStart(2, "0")}</span>
+              </p>
+              <Heading level="step" as="h3" style={{ fontSize: TYPE.card, marginBottom: 10 }}>{step.title}</Heading>
+              <BodyText style={{ fontSize: "15px", lineHeight: 1.65 }}>{step.body}</BodyText>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      {/* FEATURES */}
       <section id="features" style={{ padding: "clamp(48px, 8vw, 80px) clamp(20px, 6vw, 80px)" }}>
         <SectionIntro
           align="split"
-          eyebrow="Why teams switch"
+          eyebrow="Features"
           title={<>One deity, the whole testing loop.</>}
           body="Author, heal, run and report in one place — no stitching five tools together, no framework to babysit."
         />
 
-        <div className="grid grid-cols-1 lg:grid-cols-6 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {leadFeatures.map(({ Icon, accent, title, body }) => (
-            <article key={title} className="flex flex-col lg:col-span-3" style={{ ...cardStyle, background: ACCENTS[accent].tint }}>
+            <article key={title} className="flex flex-col sm:col-span-2" style={{ ...cardStyle, background: ACCENTS[accent].tint }}>
               <IconBox Icon={Icon} accent={accent} />
               <Heading level="subsection" as="h3" style={{ fontSize: TYPE.cardLarge, margin: "20px 0 14px" }}>{title}</Heading>
               <BodyText style={{ fontSize: "15px", lineHeight: 1.7 }}>{body}</BodyText>
             </article>
           ))}
 
-          <article className="flex flex-col lg:col-span-2" style={{ ...cardStyle, background: ACCENTS.orange.tint }}>
-            <Heading level="bento" as="h3" style={{ fontSize: "clamp(32px, 3vw, 40px)", lineHeight: 1 }}>94%</Heading>
-            <p style={{ fontFamily: "'Clash Grotesk', sans-serif", fontWeight: 600, fontSize: TYPE.card, marginTop: 8, marginBottom: 10 }}>self-heal success</p>
-            <BodyText style={{ fontSize: "15px", lineHeight: 1.7 }}>green straight through weekly UI churn</BodyText>
-          </article>
-
           {moreFeatures.map(({ Icon, accent, title, body }) => (
-            <article key={title} className="flex flex-col lg:col-span-2" style={{ ...cardStyle, background: ACCENTS[accent].tint }}>
+            <article key={title} className="flex flex-col" style={{ background: ACCENTS[accent].tint, borderRadius: 24, padding: 24 }}>
               <IconBox Icon={Icon} accent={accent} />
-              <Heading level="step" as="h3" style={{ fontSize: TYPE.card, margin: "20px 0 10px" }}>{title}</Heading>
-              <BodyText style={{ fontSize: "15px", lineHeight: 1.7 }}>{body}</BodyText>
+              <Heading level="step" as="h3" style={{ fontSize: TYPE.cardSmall, lineHeight: 1.2, margin: "18px 0 10px" }}>{title}</Heading>
+              <BodyText style={{ fontSize: "15px", lineHeight: 1.65 }}>{body}</BodyText>
             </article>
           ))}
         </div>
       </section>
 
       <PlatformShowcase />
+
+      {/* SOLUTIONS BY INDUSTRY */}
+      <section id="solutions" style={{ padding: "clamp(48px, 8vw, 80px) clamp(16px, 5vw, 64px)" }}>
+        <SectionIntro
+          eyebrow="Solutions"
+          title="Fluent in the journeys your industry lives by."
+          body="The Asura doesn't just click buttons — it runs the flows that matter in your domain, across every surface they ship on."
+        />
+        <IndustryJourneys />
+      </section>
 
       {/* STATS */}
       <section aria-label="Bugasura Automation in numbers" className="rounded-[32px] overflow-hidden">
