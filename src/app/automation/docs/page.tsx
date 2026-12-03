@@ -66,7 +66,7 @@ export default function AutomationDocsPage() {
       <Navbar />
 
       <AutomationHero
-        tone="blue"
+        tone="orange"
         eyebrow="Docs"
         title={<>Run your tests on our devices.</>}
         body="Keep your existing Appium or Selenium suite. Point it at our hub with your access key, pick a device, and it runs on our real phones, tablets and browsers — from your own CI, anywhere. No BrowserStack, no local device setup."
@@ -205,7 +205,7 @@ export default function AutomationDocsPage() {
         primaryLabel: "Get started",
         primaryHref: AUTOMATION_APP,
         secondaryLabel: "Tour the product",
-        secondaryHref: "/automation/features",
+        secondaryHref: "/automation#features",
         secondarySameTab: true,
       }} />
     </main>

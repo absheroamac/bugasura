@@ -60,7 +60,7 @@ export default function AutomationPage() {
       <Navbar />
 
       <AutomationHero
-        tone="blue"
+        tone="orange"
         eyebrow="From the house of Moolya"
         title={<>The Asura that devours bugs on every screen.</>}
         body="Author tests in plain English. Run them on real browsers, phones and TVs. Self-healing keeps every flow green while the product changes underneath — author once, run everywhere it matters."
@@ -87,7 +87,7 @@ export default function AutomationPage() {
       </AutomationHero>
 
       {/* WHY TEAMS SWITCH */}
-      <section id="why" style={{ padding: "clamp(48px, 8vw, 80px) clamp(20px, 6vw, 80px)" }}>
+      <section id="features" style={{ padding: "clamp(48px, 8vw, 80px) clamp(20px, 6vw, 80px)" }}>
         <SectionIntro
           align="split"
           eyebrow="Why teams switch"

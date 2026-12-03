@@ -190,7 +190,7 @@ export default function AutomationReadinessPage() {
         primaryLabel: "Get started",
         primaryHref: AUTOMATION_APP,
         secondaryLabel: "Tour the product",
-        secondaryHref: "/automation/features",
+        secondaryHref: "/automation#features",
         secondarySameTab: true,
       }} />
     </main>

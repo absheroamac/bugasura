@@ -10,7 +10,7 @@ import Button from "@/components/ui/Button";
 
 /* ─── Dropdown content ─────────────────────────────────────── */
 
-type DropdownKey = "Platform" | "Solutions" | "Automation" | "Asuras" | "Resources";
+type DropdownKey = "Platform" | "Solutions" | "Asuras" | "Resources";
 
 const dropdownData: Record<DropdownKey, {
   heading: string;
@@ -53,21 +53,6 @@ const dropdownData: Record<DropdownKey, {
     illustration: "/navbar/dropdown/solutions.png",
     illustrationAspect: 2.12,
   },
-  Automation: {
-    heading: "Automation Overview",
-    headingDesc: "Self-healing tests on every screen",
-    headingHref: "/automation",
-    arrow: true,
-    cols: 2,
-    links: [
-      { label: "Features",  desc: "Self-healing runs, live devices, CI",   href: "/automation/features" },
-      { label: "Solutions", desc: "The journeys your industry lives by",   href: "/automation/solutions" },
-      { label: "Readiness", desc: "A verdict on AI-built software",        href: "/automation/readiness" },
-      { label: "Docs",      desc: "Run your tests on our devices",         href: "/automation/docs" },
-    ],
-    illustration: "/asuras/hero-illustration.avif",
-    illustrationAspect: 2.03,
-  },
   Asuras: {
     heading: "Asuras",
     headingHref: "#",
@@ -104,7 +89,7 @@ const dropdownData: Record<DropdownKey, {
 const navLinks: { label: string; href: string; dropdown: boolean; badge: string | null }[] = [
   { label: "Platform",  href: "#", dropdown: true,  badge: null },
   { label: "Solutions", href: "#", dropdown: true,  badge: null },
-  { label: "Automation", href: "#", dropdown: true, badge: null },
+  { label: "Automation", href: "/automation", dropdown: false, badge: null },
   { label: "Asuras",   href: "/asuras", dropdown: false, badge: "Agents" },
   { label: "Pricing",  href: "/pricing", dropdown: false, badge: null },
   { label: "Resources",href: "#", dropdown: true,  badge: null },

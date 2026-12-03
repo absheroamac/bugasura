@@ -6,6 +6,14 @@ const nextConfig = {
     // Optimised variants never change for a given source URL; cache for a year.
     minimumCacheTTL: 31536000,
   },
+  async redirects() {
+    // Features is a section of /automation, not its own page; keep the shared link working.
+    return [
+      { source: "/automation/features", destination: "/automation#features", permanent: false },
+      // Sub-pages are hidden for now; their files are kept. Remove these lines to bring them back.
+      ...["solutions", "readiness", "docs"].map((page) => ({ source: `/automation/${page}`, destination: "/automation", permanent: false })),
+    ];
+  },
   async rewrites() {
     return {
       // Browsers that can't decode AVIF don't advertise image/avif in their Accept header.
