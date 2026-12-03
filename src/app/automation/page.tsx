@@ -8,6 +8,7 @@ import AutomationHero from "@/components/sections/automation/AutomationHero";
 import SectionIntro from "@/components/sections/automation/SectionIntro";
 import IconBox, { ACCENTS } from "@/components/sections/automation/IconBox";
 import PlatformShowcase from "@/components/sections/automation/PlatformShowcase";
+import AutomationProcess from "@/components/sections/automation/AutomationProcess";
 import IndustryJourneys from "@/components/sections/automation/IndustryJourneys";
 import { TYPE } from "@/components/sections/automation/type";
 import { AUTOMATION_APP, TALK_TO_US } from "@/lib/automation";
@@ -52,15 +53,6 @@ const moreFeatures = [
   { Icon: SquareTerminal, accent: "orange" as const, title: "CLI & CI",               body: "The same engine from your terminal or pipeline — fully scriptable." },
 ];
 
-const loop = [
-  { title: "Author", body: "Describe the flow in plain English." },
-  { title: "Heal",   body: "Locators re-match by intent when the UI shifts." },
-  { title: "Run",    body: "Real browsers, devices and TVs — live." },
-  { title: "Report", body: "Per-step evidence: screenshots, timing, logs." },
-  { title: "Bug",    body: "Failures become tracker-ready bugs with proof." },
-  { title: "Ship",   body: "Pushed to Jira, GitHub or Slack — loop closed." },
-];
-
 const stats = [
   { value: "5", label: "surfaces automated" },
   { value: "94%", label: "self-heal success" },
@@ -103,24 +95,7 @@ export default function AutomationPage() {
       </AutomationHero>
 
       {/* HOW IT WORKS */}
-      <section id="how-it-works" style={{ padding: "clamp(48px, 8vw, 80px) clamp(20px, 6vw, 80px)" }}>
-        <SectionIntro
-          eyebrow="How it works"
-          title={<>From plain English to a filed bug&nbsp;— one loop.</>}
-          body="No stitching tools together: the whole cycle lives in one place."
-        />
-        <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4" style={{ listStyle: "none" }}>
-          {loop.map((step, i) => (
-            <li key={step.title} style={{ background: "#ffffff", border: "1px solid var(--hairline)", borderRadius: 24, padding: 28 }}>
-              <p style={{ fontFamily: "'Clash Grotesk', sans-serif", fontWeight: 600, fontSize: 24, lineHeight: 1, marginBottom: 20 }}>
-                <span style={{ color: "#E52727" }}>{String(i + 1).padStart(2, "0")}</span>
-              </p>
-              <Heading level="step" as="h3" style={{ fontSize: TYPE.card, marginBottom: 10 }}>{step.title}</Heading>
-              <BodyText style={{ fontSize: "15px", lineHeight: 1.65 }}>{step.body}</BodyText>
-            </li>
-          ))}
-        </ol>
-      </section>
+      <AutomationProcess />
 
       {/* FEATURES */}
       <section id="features" style={{ padding: "clamp(48px, 8vw, 80px) clamp(20px, 6vw, 80px)" }}>
