@@ -32,7 +32,7 @@ const chip = {
 };
 
 /** Four lead industries with their journey, then eight more domains. */
-export default function IndustryJourneys({ titleAs = "h3" }: { titleAs?: "h2" | "h3" }) {
+export default function IndustryJourneys() {
   return (
     <>
       {/* Lead industries with their journey */}
@@ -41,7 +41,7 @@ export default function IndustryJourneys({ titleAs = "h3" }: { titleAs?: "h2" | 
           <article key={title} style={{ background: ACCENTS[accent].tint, borderRadius: 24, padding: "clamp(24px, 3vw, 36px)" }}>
             <div className="flex items-center gap-4 mb-6">
               <IconBox Icon={Icon} accent={accent} />
-              <Heading level="step" as={titleAs} style={{ fontSize: TYPE.cardLarge }}>{title}</Heading>
+              <Heading level="step" as="h3" style={{ fontSize: TYPE.cardLarge }}>{title}</Heading>
             </div>
             <ol aria-label={`${title} journey`} className="flex flex-wrap items-center gap-2 mb-5" style={{ listStyle: "none" }}>
               {steps.map((step) => (
@@ -66,7 +66,7 @@ export default function IndustryJourneys({ titleAs = "h3" }: { titleAs?: "h2" | 
         {domains.map(({ Icon, title, flows }) => (
           <article key={title} className="flex flex-col" style={{ background: "#ffffff", border: "1px solid var(--hairline)", borderRadius: 24, padding: 24 }}>
             <IconBox Icon={Icon} accent="orange" />
-            <Heading level="step" as={titleAs} style={{ fontSize: TYPE.cardSmall, lineHeight: 1.2, margin: "18px 0 14px" }}>{title}</Heading>
+            <Heading level="step" as="h3" style={{ fontSize: TYPE.cardSmall, lineHeight: 1.2, margin: "18px 0 14px" }}>{title}</Heading>
             <ul className="flex flex-wrap gap-2" style={{ listStyle: "none" }}>
               {flows.map((flow) => (
                 <li key={flow} style={chip}>{flow}</li>

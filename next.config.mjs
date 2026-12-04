@@ -7,8 +7,11 @@ const nextConfig = {
     minimumCacheTTL: 31536000,
   },
   async redirects() {
-    // Features and its old link live on as a section of /automation.
-    return [{ source: "/automation/features", destination: "/automation#features", permanent: false }];
+    // Features and Solutions are sections of /automation; their old links still work.
+    return [
+      { source: "/automation/features", destination: "/automation#features", permanent: false },
+      { source: "/automation/solutions", destination: "/automation#solutions", permanent: false },
+    ];
   },
   async rewrites() {
     return {

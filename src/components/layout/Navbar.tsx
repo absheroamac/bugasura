@@ -61,7 +61,7 @@ const dropdownData: Record<DropdownKey, {
     cols: 2,
     links: [
       { label: "Features",  desc: "Self-healing runs, live devices, CI",   href: "/automation#features" },
-      { label: "Solutions", desc: "The journeys your industry lives by",   href: "/automation/solutions" },
+      { label: "Solutions", desc: "The journeys your industry lives by",   href: "/automation#solutions" },
       { label: "Readiness", desc: "A verdict on AI-built software",        href: "/automation/readiness" },
       { label: "Docs",      desc: "Run your tests on our devices",         href: "/automation/docs" },
     ],
