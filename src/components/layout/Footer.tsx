@@ -3,6 +3,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { BadgeCheck, Lock } from "lucide-react";
 import { Button, Heading, BodyText } from "@/components/ui";
 
 const CTA_BG = "#6D0103";
@@ -75,6 +76,14 @@ const footerNav: { heading: string; links: FooterLink[] }[] = [
       { label: "Talk to Us",      href: "https://calendly.com/get-bugasura/45min", external: true },
     ],
   },
+];
+
+// Only ISO is a certification; the others are stated as compliance.
+const complianceLabels = [
+  { Icon: Lock,       label: "ISO/IEC 27001 certified" },
+  { Icon: BadgeCheck, label: "SOC 2 Type II compliant" },
+  { Icon: BadgeCheck, label: "GDPR compliant" },
+  { Icon: BadgeCheck, label: "HIPAA compliant" },
 ];
 
 type CtaConfig = {
@@ -226,6 +235,16 @@ export default function Footer({ cta }: { cta?: CtaConfig }) {
           </p>
         </div>
       </div>
+
+      {/* ── Compliance labels ── */}
+      <ul aria-label="Security and compliance" className="flex flex-wrap gap-2 lg:gap-3 px-6 lg:px-12 pb-6 lg:pb-8" style={{ listStyle: "none" }}>
+        {complianceLabels.map(({ Icon, label }) => (
+          <li key={label} className="flex items-center gap-2" style={{ border: "1px solid rgba(255,255,255,0.3)", borderRadius: 999, padding: "8px 14px", fontSize: "13px", lineHeight: 1.2, color: "#ffffff" }}>
+            <Icon size={15} strokeWidth={1.8} aria-hidden />
+            {label}
+          </li>
+        ))}
+      </ul>
 
       {/* Copyright — mobile only, below nav grid */}
       <p className="lg:hidden px-6 pb-2 text-left" style={{ fontSize: "12px", color: "rgba(255,255,255,0.4)" }}>

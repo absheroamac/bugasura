@@ -227,7 +227,7 @@ export default function SecurityPage() {
           </div>
           <div style={{ flex: 1 }}>
             <Heading level="subsection" as="h3" color="var(--dark)" style={{ fontSize: "clamp(20px, 2.5vw, 28px)", lineHeight: 1.2, marginBottom: "8px" }}>
-              SOC 2 Type II certification
+              SOC 2 Type II compliance
             </Heading>
             <BodyText color="rgba(30,30,30,0.8)" style={{ fontSize: "14px", lineHeight: 1.65 }}>
               Full audit report available under NDA. Covers security, availability, processing integrity, confidentiality, and privacy trust service criteria.

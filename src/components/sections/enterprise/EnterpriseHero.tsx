@@ -3,7 +3,7 @@ import { ShieldCheck, Lock, Globe, BadgeCheck, Server } from "lucide-react";
 import { Button, Heading, BodyText } from "@/components/ui";
 
 const badges: { Icon: React.ElementType; label: string; desc: string }[] = [
-  { Icon: ShieldCheck, label: "SOC 2 Type II certified",           desc: "Independently audited — security, availability, and privacy controls verified" },
+  { Icon: ShieldCheck, label: "SOC 2 Type II compliant",           desc: "Independently audited — security, availability, and privacy controls verified" },
   { Icon: Lock,        label: "ISO/IEC 27001 certified",           desc: "Information security management system independently certified" },
   { Icon: Globe,       label: "Data hosted in India & Singapore",  desc: "Dedicated infrastructure with regional data residency guarantees" },
   { Icon: BadgeCheck,  label: "SSO & SAML supported",             desc: "Enterprise identity management with your existing IdP" },

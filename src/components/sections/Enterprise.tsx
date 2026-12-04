@@ -4,7 +4,7 @@ import { Button } from "@/components/ui";
 const badges = [
   {
     icon: "/enterprise/soc2.svg",
-    label: "SOC 2 Type II\ncertified",
+    label: "SOC 2 Type II\ncompliant",
   },
   {
     icon: "/enterprise/iso27001.svg",

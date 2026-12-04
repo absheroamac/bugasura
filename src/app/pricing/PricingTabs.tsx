@@ -92,7 +92,7 @@ export function PricingTabs() {
               ["Chrome Reporter + Web Widget", "capture bugs from anywhere"],
               ["Integrations", "GitHub, Jira, Asana, Slack, ClickUp, and more"],
               ["50 GB storage", "free, forever — no upgrades needed"],
-              ["SOC 2 Type II", "certified security for procurement teams"],
+              ["SOC 2 Type II", "compliant security for procurement teams"],
             ].map(([title, desc]) => (
               <li key={title} className={styles.featureItem}>
                 <CheckIcon color="#1D9E75" />
@@ -150,7 +150,7 @@ export function PricingTabs() {
               ["Context-driven testing", "tests generated from full product context, not just scripts"],
               ["Unlimited Asura runs", "production-scale execution with priority queue"],
               ["On-premises deployment", "your infrastructure, your data residency"],
-              ["SOC 2 Type II", "certified security for procurement teams"],
+              ["SOC 2 Type II", "compliant security for procurement teams"],
               ["SSO & SAML", "enterprise identity management"],
               ["Data isolation", "dedicated infrastructure, India & Singapore hosting"],
               ["Private AI mode", "your data never trains any model"],

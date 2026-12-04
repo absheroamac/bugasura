@@ -1,7 +1,7 @@
 import { Button, Heading, BodyText } from "@/components/ui";
 
 const badges = [
-  { src: "/enterprise/soc2.svg",        label: "SOC 2 Type II\ncertified" },
+  { src: "/enterprise/soc2.svg",        label: "SOC 2 Type II\ncompliant" },
   { src: "/enterprise/data-hosted.svg", label: "Data hosted in India\n& Singapore" },
   { src: "/enterprise/sso.svg",         label: "SSO & SAML\nsupported" },
   { src: "/enterprise/on-prem.svg",     label: "On-prem\navailable" },

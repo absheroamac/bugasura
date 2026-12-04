@@ -26,7 +26,7 @@ const FAQS = [
   },
   {
     q: "Where is data hosted? What about compliance?",
-    a: "Cloud hosting runs on servers in India and Singapore. Custom plans support data residency selection, dedicated infrastructure, and on-premises deployment. Bugasura is SOC 2 Type II certified. Full security and compliance documentation is available for procurement teams under NDA.",
+    a: "Cloud hosting runs on servers in India and Singapore. Custom plans support data residency selection, dedicated infrastructure, and on-premises deployment. Bugasura is SOC 2 Type II compliant. Full security and compliance documentation is available for procurement teams under NDA.",
   },
 ];
 

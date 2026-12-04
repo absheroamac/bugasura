@@ -7,13 +7,8 @@ const nextConfig = {
     minimumCacheTTL: 31536000,
   },
   async redirects() {
-    // Features is a section of /automation, not its own page; keep the shared link working.
-    return [
-      { source: "/automation/features", destination: "/automation#features", permanent: false },
-      // Sub-pages are hidden for now; their files are kept. Remove these lines to bring them back.
-      { source: "/automation/solutions", destination: "/automation#solutions", permanent: false },
-      ...["readiness", "docs"].map((page) => ({ source: `/automation/${page}`, destination: "/automation", permanent: false })),
-    ];
+    // Features and its old link live on as a section of /automation.
+    return [{ source: "/automation/features", destination: "/automation#features", permanent: false }];
   },
   async rewrites() {
     return {
