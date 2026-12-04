@@ -111,6 +111,19 @@ const defaultCta: CtaConfig = {
   secondaryHref: "https://calendly.com/get-bugasura/45min",
 };
 
+function ComplianceLabels({ className }: { className: string }) {
+  return (
+    <ul aria-label="Security and compliance" className={className} style={{ listStyle: "none" }}>
+      {complianceLabels.map(({ Icon, label }) => (
+        <li key={label} className="flex items-center gap-2" style={{ border: "1px solid rgba(255,255,255,0.3)", borderRadius: 999, padding: "8px 14px", fontSize: "13px", lineHeight: 1.2, color: "#ffffff", whiteSpace: "nowrap" }}>
+          <Icon size={15} strokeWidth={1.8} aria-hidden />
+          {label}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 export default function Footer({ cta }: { cta?: CtaConfig }) {
   const c = cta ?? defaultCta;
   return (
@@ -228,26 +241,20 @@ export default function Footer({ cta }: { cta?: CtaConfig }) {
           </div>
         ))}
 
-        {/* Copyright — right-aligned on desktop, hidden in grid on mobile */}
-        <div className="hidden lg:flex items-end ml-auto">
-          <p style={{ fontSize: "12px", color: "rgba(255,255,255,0.4)", whiteSpace: "nowrap" }}>
+        {/* Compliance labels and copyright — right-aligned on wide screens */}
+        <div className="hidden xl:flex flex-col items-end justify-between gap-6 ml-auto">
+          <ComplianceLabels className="flex flex-col items-stretch gap-3" />
+          <p className="mt-auto" style={{ fontSize: "12px", color: "rgba(255,255,255,0.4)", whiteSpace: "nowrap" }}>
             © 2026 Moolya Software Testing Pvt. Ltd.
           </p>
         </div>
       </div>
 
-      {/* ── Compliance labels ── */}
-      <ul aria-label="Security and compliance" className="flex flex-wrap gap-2 lg:gap-3 px-6 lg:px-12 pb-6 lg:pb-8" style={{ listStyle: "none" }}>
-        {complianceLabels.map(({ Icon, label }) => (
-          <li key={label} className="flex items-center gap-2" style={{ border: "1px solid rgba(255,255,255,0.3)", borderRadius: 999, padding: "8px 14px", fontSize: "13px", lineHeight: 1.2, color: "#ffffff" }}>
-            <Icon size={15} strokeWidth={1.8} aria-hidden />
-            {label}
-          </li>
-        ))}
-      </ul>
+      {/* Compliance labels — below the nav on smaller screens */}
+      <ComplianceLabels className="flex xl:hidden flex-wrap gap-2 lg:gap-3 px-6 lg:px-12 pb-6 lg:pb-8" />
 
-      {/* Copyright — mobile only, below nav grid */}
-      <p className="lg:hidden px-6 pb-2 text-left" style={{ fontSize: "12px", color: "rgba(255,255,255,0.4)" }}>
+      {/* Copyright — smaller screens, below the labels */}
+      <p className="xl:hidden px-6 lg:px-12 pb-2 text-left" style={{ fontSize: "12px", color: "rgba(255,255,255,0.4)" }}>
         © 2026 Moolya Software Testing Pvt. Ltd.
       </p>
 
