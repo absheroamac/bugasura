@@ -49,11 +49,11 @@ export default function Enterprise() {
         }}
       >
         {/* Badges row */}
-        <div className="grid grid-cols-2 lg:grid-cols-12 items-start w-full max-w-[1000px] gap-8 lg:gap-y-10 mb-10 lg:mb-12">
+        <div className="grid grid-cols-2 lg:flex lg:flex-nowrap items-start justify-center w-full gap-8 lg:gap-6 xl:gap-10 2xl:gap-16 mb-10 lg:mb-12">
           {badges.map((badge, i) => (
             <div
               key={badge.label}
-              className={`flex flex-col items-center gap-3 ${i < 4 ? "lg:col-span-3" : "lg:col-span-4"}${i === badges.length - 1 ? " col-span-2" : ""}`}
+              className={`flex flex-col items-center gap-3${i === badges.length - 1 ? " col-span-2 lg:col-span-1" : ""}`}
             >
               <Image
                 src={badge.icon}
@@ -63,7 +63,7 @@ export default function Enterprise() {
                 className="block"
               />
               <p
-                className="text-center text-[17px] lg:text-[18px]"
+                className="text-center text-[17px] lg:text-[14px] xl:text-[16px] 2xl:text-[18px]"
                 style={{
                   fontFamily: "'Clash Grotesk', sans-serif",
                   fontWeight: 600,
