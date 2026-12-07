@@ -20,7 +20,7 @@ export default function AsuraPage() {
       <AsuraShowcase />
       <AsuraPlatform />
       <AsuraOpen />
-      <Footer highlightCompliance cta={{
+      <Footer cta={{
         heading: <>
           <span className="lg:block">Asuras run on{" "}</span>
           <span className="lg:block">Bugasura.</span>

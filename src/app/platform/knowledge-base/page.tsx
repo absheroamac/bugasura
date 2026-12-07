@@ -113,7 +113,7 @@ export default function KnowledgeBasePage() {
         ]}
       />
 
-      <Footer highlightCompliance cta={{
+      <Footer cta={{
         heading: <>Build the context layer  your QA runs on.</>,
         body: "Free for unlimited users. Start ingesting docs in minutes.",
         primaryLabel: "Start for free",

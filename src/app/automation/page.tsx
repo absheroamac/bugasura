@@ -166,7 +166,7 @@ export default function AutomationPage() {
         <Eyebrow variant="badge" color="#1E1E1E" style={{ marginTop: 28 }}>The Automation Asura · A Moolya product</Eyebrow>
       </section>
 
-      <Footer highlightCompliance cta={{
+      <Footer cta={{
         heading: <>Summon the</>,
         subheading: <>Automation Asura.</>,
         body: "Start authoring self-healing tests today — every platform, every domain, one loop.",

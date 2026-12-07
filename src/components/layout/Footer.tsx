@@ -111,29 +111,15 @@ const defaultCta: CtaConfig = {
   secondaryHref: "https://calendly.com/get-bugasura/45min",
 };
 
-function ComplianceLabels({ className }: { className: string }) {
-  return (
-    <ul aria-label="Security and compliance" className={className} style={{ listStyle: "none" }}>
-      {complianceLabels.map(({ Icon, label }) => (
-        <li key={label} className="flex items-center gap-2" style={{ border: "1px solid rgba(255,255,255,0.3)", borderRadius: 999, padding: "8px 14px", fontSize: "13px", lineHeight: 1.2, color: "#ffffff", whiteSpace: "nowrap" }}>
-          <Icon size={15} strokeWidth={1.8} aria-hidden />
-          {label}
-        </li>
-      ))}
-    </ul>
-  );
-}
-
-/** Large cards, for pages that don't show compliance anywhere in their body. */
 function ComplianceCards() {
   return (
     <ul aria-label="Security and compliance" className="grid grid-cols-2 lg:grid-cols-4 gap-3 mx-3" style={{ listStyle: "none" }}>
       {complianceLabels.map(({ Icon, label }) => (
-        <li key={label} className="flex flex-col lg:flex-row items-start lg:items-center gap-3 lg:gap-4 p-4 lg:px-6 lg:py-5" style={{ background: "#FFF6E2", borderRadius: 20 }}>
-          <span className="flex items-center justify-center flex-shrink-0" style={{ width: 44, height: 44, borderRadius: 12, background: "rgba(229,39,39,0.1)", color: "#AC1515" }}>
-            <Icon size={22} strokeWidth={1.8} aria-hidden />
+        <li key={label} className="flex items-center gap-2 lg:gap-3 px-2.5 py-2.5 lg:px-4" style={{ background: "#FFF6E2", borderRadius: 14 }}>
+          <span className="flex items-center justify-center flex-shrink-0" style={{ width: 32, height: 32, borderRadius: 9, background: "rgba(229,39,39,0.1)", color: "#AC1515" }}>
+            <Icon size={17} strokeWidth={1.8} aria-hidden />
           </span>
-          <span style={{ fontFamily: "'Clash Grotesk', sans-serif", fontWeight: 600, fontSize: "clamp(15px, 1.4vw, 18px)", lineHeight: 1.3, color: "#1A0A00" }}>
+          <span style={{ fontFamily: "'Clash Grotesk', sans-serif", fontWeight: 600, fontSize: "clamp(13px, 1.2vw, 16px)", lineHeight: 1.3, color: "#1A0A00" }}>
             {label}
           </span>
         </li>
@@ -142,7 +128,7 @@ function ComplianceCards() {
   );
 }
 
-export default function Footer({ cta, highlightCompliance = false }: { cta?: CtaConfig; highlightCompliance?: boolean }) {
+export default function Footer({ cta }: { cta?: CtaConfig }) {
   const c = cta ?? defaultCta;
   return (
     <footer
@@ -214,7 +200,7 @@ export default function Footer({ cta, highlightCompliance = false }: { cta?: Cta
         </div>
       </div>
 
-      {highlightCompliance && <ComplianceCards />}
+      <ComplianceCards />
 
       {/* ── Footer nav ── */}
       <div className="grid grid-cols-2 lg:flex lg:justify-start px-6 lg:px-12 py-8 lg:py-10 gap-8 lg:gap-[72px]">
@@ -261,19 +247,15 @@ export default function Footer({ cta, highlightCompliance = false }: { cta?: Cta
           </div>
         ))}
 
-        {/* Compliance labels and copyright — right-aligned on wide screens */}
-        <div className="hidden xl:flex flex-col items-end justify-between gap-6 ml-auto">
-          {!highlightCompliance && <ComplianceLabels className="flex flex-col items-stretch gap-3" />}
-          <p className="mt-auto" style={{ fontSize: "12px", color: "rgba(255,255,255,0.4)", whiteSpace: "nowrap" }}>
+        {/* Copyright — right-aligned on wide screens */}
+        <div className="hidden xl:flex items-end ml-auto">
+          <p style={{ fontSize: "12px", color: "rgba(255,255,255,0.4)", whiteSpace: "nowrap" }}>
             © 2026 Moolya Software Testing Pvt. Ltd.
           </p>
         </div>
       </div>
 
-      {/* Compliance labels — below the nav on smaller screens */}
-      {!highlightCompliance && <ComplianceLabels className="flex xl:hidden flex-wrap gap-2 lg:gap-3 px-6 lg:px-12 pb-6 lg:pb-8" />}
-
-      {/* Copyright — smaller screens, below the labels */}
+      {/* Copyright — smaller screens, below the nav */}
       <p className="xl:hidden px-6 lg:px-12 pb-2 text-left" style={{ fontSize: "12px", color: "rgba(255,255,255,0.4)" }}>
         © 2026 Moolya Software Testing Pvt. Ltd.
       </p>

@@ -146,7 +146,7 @@ export default function EngineeringTeamsPage() {
       />
 
 
-      <Footer highlightCompliance cta={{
+      <Footer cta={{
         heading: <>Quality built into how your engineering team works.</>,
         body: "Free for your whole team. MCP server is open source. Start in minutes.",
         primaryLabel: "Start for free",

@@ -164,7 +164,7 @@ export default function TestManagementPage() {
         ]}
       />
 
-      <Footer highlightCompliance cta={{
+      <Footer cta={{
         heading: <>Test management that knows  what you&apos;re building.</>,
         body: "Free for unlimited users, unlimited test cases, unlimited sprints.",
         primaryLabel: "Start for free",

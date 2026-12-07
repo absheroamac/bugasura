@@ -183,7 +183,7 @@ export default function AutomationReadinessPage() {
         </div>
       </section>
 
-      <Footer highlightCompliance cta={{
+      <Footer cta={{
         heading: <>Know before you</>,
         subheading: <>bet your brand on it.</>,
         body: "An independent verdict on AI-built software — before you show investors, open the gates, or accept a vendor build.",

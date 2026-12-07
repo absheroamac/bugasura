@@ -130,7 +130,7 @@ export default function BugTrackerPage() {
         ]}
       />
 
-      <Footer highlightCompliance cta={{
+      <Footer cta={{
         heading: <>The bug tracker your whole  team will actually use.</>,
         body: "Free forever. Unlimited bugs, unlimited users, unlimited projects.",
         primaryLabel: "Start for free",

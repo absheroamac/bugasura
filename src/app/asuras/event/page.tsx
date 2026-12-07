@@ -788,7 +788,7 @@ export default function AsuraEventPage() {
       </section>
 
 
-      <Footer highlightCompliance cta={{
+      <Footer cta={{
         heading: <>
           <span className="lg:block">Your Asura is</span>
           <span className="lg:block">waiting.</span>

@@ -198,7 +198,7 @@ export default function AutomationDocsPage() {
         </div>
       </div>
 
-      <Footer highlightCompliance cta={{
+      <Footer cta={{
         heading: <>Point your suite</>,
         subheading: <>at our devices.</>,
         body: "Grab an access key, pick a device, change one URL — your tests run on our real phones and browsers.",
