@@ -17,7 +17,7 @@ const FREE_SPECS = [
   { Icon: Monitor,       label: "Chrome Reporter + Web Widget", value: "Capture bugs from anywhere" },
   { Icon: Plug,          label: "Integrations",                 value: "GitHub, Jira, Asana, Slack, ClickUp, and more" },
   { Icon: HardDrive,     label: "Storage",                      value: "50 GB free, forever — no upgrades needed" },
-  { Icon: BadgeCheck,    label: "SOC 2 Type II",                value: "Compliant security for procurement teams" },
+  { Icon: BadgeCheck,    label: "Security & compliance",        value: "ISO/IEC 27001 certified; SOC 2 Type II, GDPR and HIPAA compliant" },
 ];
 
 const CUSTOM_SPECS = [

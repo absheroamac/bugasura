@@ -118,14 +118,17 @@ export default function SecurityPage() {
         </div>
 
         {/* Stat cards */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 px-8 lg:px-20 pb-8 lg:pb-10">
+        <div className="grid grid-cols-2 lg:grid-cols-12 gap-3 px-8 lg:px-20 pb-8 lg:pb-10">
           {[
             { Icon: Shield,    label: "SOC 2 Type II Compliant",  desc: "Independently audited by an AICPA-licensed firm. Covers security, availability, processing integrity, confidentiality, and privacy." },
+            { Icon: Lock,      label: "ISO/IEC 27001 Certified",   desc: "Information security management system independently certified." },
+            { Icon: BadgeCheck, label: "GDPR Compliant",          desc: "Personal data handled in line with GDPR." },
+            { Icon: BadgeCheck, label: "HIPAA Compliant",         desc: "Protected health information handled in line with HIPAA." },
             { Icon: Server,    label: "AWS Global Infrastructure", desc: "Built on AWS with multi-region redundancy, 24/7 monitoring, and world-class uptime SLAs." },
             { Icon: Lock,      label: "End-to-End Encryption",     desc: "All data encrypted in transit with TLS and at rest with AES-256. No plaintext storage." },
             { Icon: HardDrive, label: "Multi-Tier Backup Policy",  desc: "Daily, 6-hourly, and weekly backups across two providers and two geographic regions." },
-          ].map(({ Icon, label, desc }) => (
-            <div key={label} className="flex flex-col" style={{ background: "#FFF6E2", borderRadius: "20px", padding: "20px" }}>
+          ].map(({ Icon, label, desc }, i) => (
+            <div key={label} className={`flex flex-col ${i < 4 ? "lg:col-span-3" : "lg:col-span-4"}${i === 6 ? " col-span-2" : ""}`} style={{ background: "#FFF6E2", borderRadius: "20px", padding: "20px" }}>
               <div style={{ width: "44px", height: "44px", borderRadius: "12px", background: "rgba(0,119,194,0.1)", display: "flex", alignItems: "center", justifyContent: "center", marginBottom: "14px" }}>
                 <Icon size={22} strokeWidth={1.6} color="#0077C2" />
               </div>

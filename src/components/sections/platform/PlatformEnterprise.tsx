@@ -2,6 +2,9 @@ import { Button, Heading, BodyText } from "@/components/ui";
 
 const badges = [
   { src: "/enterprise/soc2.svg",        label: "SOC 2 Type II\ncompliant" },
+  { src: "/enterprise/iso27001.svg",    label: "ISO/IEC 27001\ncertified" },
+  { src: "/enterprise/soc2.svg",        label: "GDPR\ncompliant" },
+  { src: "/enterprise/soc2.svg",        label: "HIPAA\ncompliant" },
   { src: "/enterprise/data-hosted.svg", label: "Data hosted in India\n& Singapore" },
   { src: "/enterprise/sso.svg",         label: "SSO & SAML\nsupported" },
   { src: "/enterprise/on-prem.svg",     label: "On-prem\navailable" },
@@ -48,13 +51,13 @@ export default function PlatformEnterprise() {
           </div>
         </div>
 
-        {/* Right — 2×2 badge grid */}
+        {/* Right — two-column badge grid */}
         <div
           className="grid grid-cols-2 gap-x-10 gap-y-8 lg:gap-x-16 lg:gap-y-10 mt-10 lg:mt-0 lg:flex-1"
           style={{ maxWidth: "480px" }}
         >
-          {badges.map((badge) => (
-            <div key={badge.label} className="flex flex-col items-center text-center gap-3">
+          {badges.map((badge, i) => (
+            <div key={badge.label} className={`flex flex-col items-center text-center gap-3${i === badges.length - 1 ? " col-span-2" : ""}`}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={badge.src}

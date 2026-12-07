@@ -142,7 +142,7 @@ export default function EnterpriseSecurity() {
 
       </div>
 
-      {/* Certifications — SOC 2 + ISO/IEC 27001 */}
+      {/* Certifications and compliance */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-4" style={{ marginTop: GAP }}>
 
         {/* SOC 2 */}
@@ -171,6 +171,32 @@ export default function EnterpriseSecurity() {
               Our Information Security Management System covers the development, maintenance, operation and support of Bugasura. Certified by GCAI, valid until 03.11.2029.
             </BodyText>
           </div>
+        </div>
+
+        {/* GDPR */}
+        <div className="flex flex-col" style={{ background: "#FFDAA8", borderRadius: RADIUS, padding: "28px 32px" }}>
+          <div style={iconBox}>
+            <BadgeCheck size={28} strokeWidth={1.6} color="#1A1A1A" />
+          </div>
+          <Heading level="subsection" as="h3" color="var(--dark)" style={{ fontSize: "clamp(20px, 2.5vw, 28px)", lineHeight: 1.2, marginBottom: "10px" }}>
+            GDPR compliance
+          </Heading>
+          <BodyText color="rgba(30,30,30,0.8)" style={{ fontSize: "14px", lineHeight: 1.65, marginBottom: 0 }}>
+            Personal data handled in line with GDPR.
+          </BodyText>
+        </div>
+
+        {/* HIPAA */}
+        <div className="flex flex-col" style={{ background: "#FDD9C8", borderRadius: RADIUS, padding: "28px 32px" }}>
+          <div style={iconBox}>
+            <BadgeCheck size={28} strokeWidth={1.6} color="#1A1A1A" />
+          </div>
+          <Heading level="subsection" as="h3" color="var(--dark)" style={{ fontSize: "clamp(20px, 2.5vw, 28px)", lineHeight: 1.2, marginBottom: "10px" }}>
+            HIPAA compliance
+          </Heading>
+          <BodyText color="rgba(30,30,30,0.8)" style={{ fontSize: "14px", lineHeight: 1.65, marginBottom: 0 }}>
+            Protected health information handled in line with HIPAA.
+          </BodyText>
         </div>
       </div>
     </section>

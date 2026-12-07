@@ -124,7 +124,25 @@ function ComplianceLabels({ className }: { className: string }) {
   );
 }
 
-export default function Footer({ cta }: { cta?: CtaConfig }) {
+/** Large cards, for pages that don't show compliance anywhere in their body. */
+function ComplianceCards() {
+  return (
+    <ul aria-label="Security and compliance" className="grid grid-cols-2 lg:grid-cols-4 gap-3 mx-3" style={{ listStyle: "none" }}>
+      {complianceLabels.map(({ Icon, label }) => (
+        <li key={label} className="flex flex-col lg:flex-row items-start lg:items-center gap-3 lg:gap-4 p-4 lg:px-6 lg:py-5" style={{ background: "#FFF6E2", borderRadius: 20 }}>
+          <span className="flex items-center justify-center flex-shrink-0" style={{ width: 44, height: 44, borderRadius: 12, background: "rgba(229,39,39,0.1)", color: "#AC1515" }}>
+            <Icon size={22} strokeWidth={1.8} aria-hidden />
+          </span>
+          <span style={{ fontFamily: "'Clash Grotesk', sans-serif", fontWeight: 600, fontSize: "clamp(15px, 1.4vw, 18px)", lineHeight: 1.3, color: "#1A0A00" }}>
+            {label}
+          </span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+export default function Footer({ cta, highlightCompliance = false }: { cta?: CtaConfig; highlightCompliance?: boolean }) {
   const c = cta ?? defaultCta;
   return (
     <footer
@@ -196,6 +214,8 @@ export default function Footer({ cta }: { cta?: CtaConfig }) {
         </div>
       </div>
 
+      {highlightCompliance && <ComplianceCards />}
+
       {/* ── Footer nav ── */}
       <div className="grid grid-cols-2 lg:flex lg:justify-start px-6 lg:px-12 py-8 lg:py-10 gap-8 lg:gap-[72px]">
         {footerNav.map((col) => (
@@ -243,7 +263,7 @@ export default function Footer({ cta }: { cta?: CtaConfig }) {
 
         {/* Compliance labels and copyright — right-aligned on wide screens */}
         <div className="hidden xl:flex flex-col items-end justify-between gap-6 ml-auto">
-          <ComplianceLabels className="flex flex-col items-stretch gap-3" />
+          {!highlightCompliance && <ComplianceLabels className="flex flex-col items-stretch gap-3" />}
           <p className="mt-auto" style={{ fontSize: "12px", color: "rgba(255,255,255,0.4)", whiteSpace: "nowrap" }}>
             © 2026 Moolya Software Testing Pvt. Ltd.
           </p>
@@ -251,7 +271,7 @@ export default function Footer({ cta }: { cta?: CtaConfig }) {
       </div>
 
       {/* Compliance labels — below the nav on smaller screens */}
-      <ComplianceLabels className="flex xl:hidden flex-wrap gap-2 lg:gap-3 px-6 lg:px-12 pb-6 lg:pb-8" />
+      {!highlightCompliance && <ComplianceLabels className="flex xl:hidden flex-wrap gap-2 lg:gap-3 px-6 lg:px-12 pb-6 lg:pb-8" />}
 
       {/* Copyright — smaller screens, below the labels */}
       <p className="xl:hidden px-6 lg:px-12 pb-2 text-left" style={{ fontSize: "12px", color: "rgba(255,255,255,0.4)" }}>

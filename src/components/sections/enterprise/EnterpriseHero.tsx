@@ -1,12 +1,14 @@
 import Image from "next/image";
-import { ShieldCheck, Lock, Globe, BadgeCheck, Server } from "lucide-react";
+import { ShieldCheck, Lock, Globe, BadgeCheck, KeyRound, Server } from "lucide-react";
 import { Button, Heading, BodyText } from "@/components/ui";
 
 const badges: { Icon: React.ElementType; label: string; desc: string }[] = [
   { Icon: ShieldCheck, label: "SOC 2 Type II compliant",           desc: "Independently audited — security, availability, and privacy controls verified" },
   { Icon: Lock,        label: "ISO/IEC 27001 certified",           desc: "Information security management system independently certified" },
+  { Icon: BadgeCheck,  label: "GDPR compliant",                    desc: "Personal data handled in line with GDPR" },
+  { Icon: BadgeCheck,  label: "HIPAA compliant",                   desc: "Protected health information handled in line with HIPAA" },
   { Icon: Globe,       label: "Data hosted in India & Singapore",  desc: "Dedicated infrastructure with regional data residency guarantees" },
-  { Icon: BadgeCheck,  label: "SSO & SAML supported",             desc: "Enterprise identity management with your existing IdP" },
+  { Icon: KeyRound,    label: "SSO & SAML supported",             desc: "Enterprise identity management with your existing IdP" },
   { Icon: Server,      label: "On-prem available",                 desc: "Deploy on your own infrastructure — full data sovereignty" },
 ];
 
@@ -81,10 +83,10 @@ export default function EnterpriseHero() {
 
       </div>
 
-      {/* ── Bottom: 5 compliance cards ── */}
-      <div className="grid grid-cols-2 lg:grid-cols-5 gap-3 px-8 lg:px-20 pb-8 lg:pb-10">
+      {/* ── Bottom: 4 compliance cards, then 3 deployment cards ── */}
+      <div className="grid grid-cols-2 lg:grid-cols-12 gap-3 px-8 lg:px-20 pb-8 lg:pb-10">
         {badges.map(({ Icon, label, desc }, i) => (
-          <div key={label} className={`flex flex-col${i === badges.length - 1 ? " col-span-2 lg:col-span-1" : ""}`} style={{ background: "#FFF6E2", borderRadius: "20px", padding: "20px" }}>
+          <div key={label} className={`flex flex-col ${i < 4 ? "lg:col-span-3" : "lg:col-span-4"}${i === badges.length - 1 ? " col-span-2" : ""}`} style={{ background: "#FFF6E2", borderRadius: "20px", padding: "20px" }}>
             <div style={{ width: "44px", height: "44px", borderRadius: "12px", background: "rgba(0,119,194,0.1)", display: "flex", alignItems: "center", justifyContent: "center", marginBottom: "14px" }}>
               <Icon size={22} strokeWidth={1.6} color="#0077C2" />
             </div>

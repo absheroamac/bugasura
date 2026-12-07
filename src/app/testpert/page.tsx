@@ -380,7 +380,7 @@ export default function TestpertPage() {
         ]}
       />
 
-      <Footer cta={{
+      <Footer highlightCompliance cta={{
         heading: <>Ready to see Testpert in action?</>,
         body: "Book a 30-minute demo — we'll walk through how Testpert maps your product context and generates expert-quality test strategy from your requirements.",
         primaryLabel: "Book a demo",

@@ -131,7 +131,7 @@ export default function RequirementsPage() {
         ]}
       />
 
-      <Footer cta={{
+      <Footer highlightCompliance cta={{
         heading: <>Requirements connected to your  whole QA system.</>,
         body: "Free for unlimited users and projects. No setup, no import friction.",
         primaryLabel: "Start for free",

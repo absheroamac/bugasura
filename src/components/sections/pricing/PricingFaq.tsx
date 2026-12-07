@@ -10,7 +10,7 @@ const FAQS = [
   },
   {
     q: "When would I need Custom pricing?",
-    a: "Custom is for three scenarios: you need on-premises or private cloud deployment with data residency guarantees; your procurement team requires SOC 2 documentation, SSO/SAML, or a dedicated success manager; or your QA team needs Testpert's advanced AI layer for risk-driven test strategy. Most teams never hit any of these — and that's fine.",
+    a: "Custom is for three scenarios: you need on-premises or private cloud deployment with data residency guarantees; your procurement team requires compliance documentation (ISO/IEC 27001, SOC 2, GDPR, HIPAA), SSO/SAML, or a dedicated success manager; or your QA team needs Testpert's advanced AI layer for risk-driven test strategy. Most teams never hit any of these — and that's fine.",
   },
   {
     q: "What exactly is Testpert, and do I need it?",
@@ -26,7 +26,7 @@ const FAQS = [
   },
   {
     q: "Where is data hosted? What about compliance?",
-    a: "Cloud hosting runs on servers in India and Singapore. Custom plans support data residency selection, dedicated infrastructure, and on-premises deployment. Bugasura is SOC 2 Type II compliant. Full security and compliance documentation is available for procurement teams under NDA.",
+    a: "Cloud hosting runs on servers in India and Singapore. Custom plans support data residency selection, dedicated infrastructure, and on-premises deployment. Bugasura is ISO/IEC 27001 certified and SOC 2 Type II, GDPR and HIPAA compliant. Full security and compliance documentation is available for procurement teams under NDA.",
   },
 ];
 

@@ -204,7 +204,7 @@ export default function JiraAlternativePage() {
           {[
             { label: "50,000+ users",         desc: "Developers, testers, and PMs across 25+ countries" },
             { label: "Unlimited free",         desc: "Every feature, unlimited users — no credit card required" },
-            { label: "SOC 2 Type II",          desc: "Independently audited security, availability, and privacy" },
+            { label: "Security & compliance",          desc: "ISO/IEC 27001 certified. SOC 2 Type II, GDPR and HIPAA compliant." },
             { label: "Setup in minutes",       desc: "Pre-configured projects, zero onboarding friction" },
           ].map(({ label, desc }) => (
             <div key={label} style={{ background: "#FFF6E2", borderRadius: "20px", padding: "20px" }}>

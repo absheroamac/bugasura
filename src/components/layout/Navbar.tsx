@@ -47,7 +47,7 @@ const dropdownData: Record<DropdownKey, {
     links: [
       { label: "Engineering Teams",    desc: "Fewer bugs reaching production",                href: "/solutions/engineering-teams" },
       { label: "QA Teams",             desc: "Your entire testing workflow, one place",       href: "/solutions/qa-teams" },
-      { label: "Enterprise",           desc: "On-prem, SOC 2, SSO, private AI",              href: "/enterprise" },
+      { label: "Enterprise",           desc: "On-prem, compliance, SSO, private AI",              href: "/enterprise" },
       { label: "Engineering Leaders",  desc: "Coverage, risk, and quality at a glance",      href: "/solutions/engineering-leaders" },
     ],
     illustration: "/navbar/dropdown/solutions.png",

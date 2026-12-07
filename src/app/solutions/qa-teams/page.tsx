@@ -158,7 +158,7 @@ export default function QATeamsPage() {
       />
 
 
-      <Footer cta={{
+      <Footer highlightCompliance cta={{
         heading: <>Build the strongest QA team in your competitive set.</>,
         body: "Free for your whole team. No seat limits, no feature gates on the core platform.",
         primaryLabel: "Start for free",

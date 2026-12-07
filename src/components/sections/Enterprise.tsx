@@ -11,6 +11,14 @@ const badges = [
     label: "ISO/IEC 27001\ncertified",
   },
   {
+    icon: "/enterprise/soc2.svg",
+    label: "GDPR\ncompliant",
+  },
+  {
+    icon: "/enterprise/soc2.svg",
+    label: "HIPAA\ncompliant",
+  },
+  {
     icon: "/enterprise/data-hosted.svg",
     label: "Data hosted in India\n& Singapore",
   },
@@ -41,11 +49,11 @@ export default function Enterprise() {
         }}
       >
         {/* Badges row */}
-        <div className="grid grid-cols-2 lg:flex lg:flex-nowrap items-start justify-center lg:justify-center w-full gap-8 lg:gap-14 xl:gap-20 mb-10 lg:mb-12">
+        <div className="grid grid-cols-2 lg:grid-cols-12 items-start w-full max-w-[1000px] gap-8 lg:gap-y-10 mb-10 lg:mb-12">
           {badges.map((badge, i) => (
             <div
               key={badge.label}
-              className={`flex flex-col items-center gap-3${i === badges.length - 1 ? " col-span-2 lg:col-span-1" : ""}`}
+              className={`flex flex-col items-center gap-3 ${i < 4 ? "lg:col-span-3" : "lg:col-span-4"}${i === badges.length - 1 ? " col-span-2" : ""}`}
             >
               <Image
                 src={badge.icon}

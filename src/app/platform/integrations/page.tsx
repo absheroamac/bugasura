@@ -159,7 +159,7 @@ export default function IntegrationsPage() {
         ]}
       />
 
-      <Footer cta={{
+      <Footer highlightCompliance cta={{
         heading: <>Connect Bugasura to where your team works.</>,
         body: "MCP server is open source. REST API is free. Chrome Reporter is free. Start in minutes.",
         primaryLabel: "Start for free",
