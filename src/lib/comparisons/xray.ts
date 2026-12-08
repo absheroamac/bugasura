@@ -8,10 +8,10 @@ export const xray: ComparisonData = {
     "Xray is licensed against your whole Jira instance, not your QA team. Bugasura is free for unlimited users and works with or without Jira.",
   heroImage: "/Comparison/xray.png",
   hero: {
-    line1: "Test Management",
-    line2: "That Does Not Bill",
-    line3: "Your Whole Company!",
-    body: "Xray is licensed to match your Jira tier. Two hundred Jira seats with ten testers pays $1,098 a month, $13,176 a year, which is $1,318 for each person who actually opens it. That is Atlassian's platform rule, not an Xray decision. You still pay it. Bugasura is free for unlimited users, integrates with Jira, and keeps working the day you leave Jira.",
+    line1: "The Xray Alternative",
+    line2: "That Works With Jira,",
+    line3: "Not Only Inside It",
+    body: "Xray is licensed to match your Jira tier. Two hundred Jira seats with ten testers pays $1,098 a month, $13,176 a year, which works out at $1,318 per year for each person who tests. That is Atlassian's platform rule rather than an Xray decision, and it still shows up on the invoice. Bugasura is free for unlimited users, integrates with Jira, and keeps working the day you leave Jira.",
   },
   whyHeading: ["Why Bugasura is the", "best FREE Xray alternative"],
   whyIntro: "Xray lives inside Jira and is billed by Jira. Bugasura works with Jira, and without it.",
@@ -21,12 +21,12 @@ export const xray: ComparisonData = {
       body: "Xray organises test artefacts as Jira issues. Bugasura builds the context those artefacts should come from: product docs in the knowledge base, requirements linked to tests, defect history showing where this area broke before, then a risk map, then generation.",
     },
     {
-      title: "You Pay for Testers, Not for Head Count",
+      title: "No Licence Tier to Match",
       body: "Atlassian's licensing page says an app only functions if its licence matches or exceeds the host product tier, even if only some licensed users need it. Bugasura prices against nothing at all.",
     },
     {
-      title: "It Survives a Move Off Jira",
-      body: "Xray tests, test sets, plans, executions and preconditions are Jira issue types. Elegant while you are on Jira, total dependency the moment you are not. Bugasura integrates with Jira instead of living inside it.",
+      title: "Works With Jira, and Without It",
+      body: "Xray tests, test sets, plans, executions and preconditions are Jira issue types. That works well while you are on Jira. It also means your test management only moves when Jira does. Bugasura integrates with Jira instead of living inside it.",
     },
     {
       title: "Capture That Is Not a Separate Desktop App",
@@ -37,12 +37,12 @@ export const xray: ComparisonData = {
       body: "Versioning, Test Case Designer and AI test model generation sit in Xray Enterprise, a second Marketplace app bought on top of the first. Bugasura is one platform on the free plan.",
     },
   ],
-  painHeading: "Want to know why so many Jira teams want to move away from Xray like you?",
+  painHeading: "What to check before you commit to Xray",
   painIntro: "Three themes dominate Xray's review base on G2 and Capterra.",
   pains: [
     {
       title: "The bill is sized to the company.",
-      body: "The per-user number in the Marketplace calculator looks cheap. The invoice is calculated on Jira seats, and most of those people never test.",
+      body: "The per-user number in the Marketplace calculator looks cheap. The invoice is calculated on Jira seats rather than on the number of testers.",
     },
     {
       title: "The learning curve is structural.",

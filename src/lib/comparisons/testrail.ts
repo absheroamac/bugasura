@@ -8,9 +8,9 @@ export const testrail: ComparisonData = {
     "TestRail manages test cases. Bugs and requirements live somewhere else, at $22 to $78 a seat. Bugasura does all three, free for unlimited users.",
   heroImage: "/Comparison/testRail.png",
   hero: {
-    line1: "The Test Management",
-    line2: "Platform TestRail",
-    line3: "Could Not Build!",
+    line1: "The TestRail",
+    line2: "Alternative That",
+    line3: "Tracks Your Bugs Too",
     body: "TestRail organises test cases beautifully. Then a tester finds a bug and has to leave. Defects live in Jira, requirements live in Confluence, evidence lives in a screenshot folder on somebody's desktop. You pay for every person in every tool, and nobody gets a free seat for only reading a report. Bugasura keeps requirements, test cases, execution, defects and the evidence in one platform. Free for unlimited users.",
   },
   whyHeading: ["Why Bugasura is the", "best FREE TestRail alternative"],
@@ -21,7 +21,7 @@ export const testrail: ComparisonData = {
       body: "TestRail starts at the test case. Bugasura starts before it. The knowledge base holds your product docs, requirements link to the tests that cover them, and defect history shows where this area has broken before. Generation works from that, not from an empty box.",
     },
     {
-      title: "Bugs Are Not a Separate Purchase",
+      title: "Bug Tracking Is Included",
       body: "TestRail stores a defect ID and links out to Jira. Bugasura tracks the defect natively, auto-linked to the case that caught it. One tool, one trail, no second licence.",
     },
     {
@@ -30,18 +30,18 @@ export const testrail: ComparisonData = {
     },
     {
       title: "Coverage Scored Against Risk",
-      body: "A risk-weighted coverage score per sprint, built from requirements, defect history and business impact. Counting test cases tells you how busy you were. It does not tell you what is going to break.",
+      body: "A risk-weighted coverage score per sprint, built from requirements, defect history and business impact. Counting test cases tells you how much you ran. Scoring against risk tells you what is most likely to break.",
     },
     {
-      title: "Nobody Pays to Read",
+      title: "Read Access Is Free",
       body: "Unlimited users, including the product manager who only opens the coverage report. TestRail has no read-only seat. Every seat is a full-price seat.",
     },
   ],
-  painHeading: "Want to know why so many QA leads want to move away from TestRail like you?",
+  painHeading: "What to check before you commit to TestRail",
   painIntro: "Four complaints show up again and again in TestRail's own review base on G2 and Capterra.",
   pains: [
     {
-      title: "It stops at test cases.",
+      title: "It covers test cases only.",
       body: "Teams buy it, like it, then find they still need a bug tracker and a requirements tool, and they are paying three vendors for one workflow.",
     },
     {
@@ -53,8 +53,8 @@ export const testrail: ComparisonData = {
       body: "Attachments are not in any UI export. Test runs and results are API only. Custom field definitions do not export, so values come out as numeric IDs.",
     },
     {
-      title: "Reporting is work.",
-      body: "Flexible, and therefore something somebody has to build and then maintain.",
+      title: "Reporting is flexible,",
+      body: "which means somebody has to build and maintain it.",
     },
   ],
   tableHeading: ["See a feature by feature", "comparison of TestRail vs Bugasura"],

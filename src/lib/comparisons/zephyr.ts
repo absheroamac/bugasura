@@ -9,10 +9,10 @@ export const zephyr: ComparisonData = {
     "Essential, Standard, Advanced, Enterprise or QMetry? One Bugasura platform instead, free for unlimited users. Pricing compared.",
   heroImage: "/Comparison/zephyr.png",
   hero: {
-    line1: "One Product",
-    line2: "Where Zephyr Gives",
-    line3: "You Five!",
-    body: "Zephyr Essential, Zephyr Standard, Zephyr Advanced, Zephyr Enterprise, QMetry. Two purchasing routes, different features in each, and a migration between two of them that drops your execution audit logs on the floor. Bugasura is one platform, free for unlimited users, that works with Jira without being licensed against it.",
+    line1: "The Zephyr Alternative",
+    line2: "With One Product",
+    line3: "and One Price",
+    body: "Zephyr Essential, Zephyr Standard, Zephyr Advanced, Zephyr Enterprise, QMetry. Two purchasing routes, different features in each, and a migration between two of them that does not carry execution audit logs across. Bugasura is one platform, free for unlimited users, that works with Jira without being licensed against it.",
   },
   whyHeading: ["Why Bugasura is the", "best FREE Zephyr alternative"],
   whyIntro: "Zephyr is a family of products with an edition matrix. Bugasura is one platform.",
@@ -26,8 +26,8 @@ export const zephyr: ComparisonData = {
       body: "No edition matrix, no separate standalone product for on-premise, no 20-user minimum.",
     },
     {
-      title: "Priced Against Nothing",
-      body: "A hundred Jira seats with ten testers pays $681 a month for Zephyr, $8,172 a year, $817 per actual tester. Bugasura charges per nobody.",
+      title: "No Per-Seat Pricing",
+      body: "A hundred Jira seats with ten testers pays $681 a month for Zephyr, $8,172 a year, $817 per actual tester. Bugasura does not price per seat.",
     },
     {
       title: "No Migration That Loses Your History",
@@ -38,14 +38,14 @@ export const zephyr: ComparisonData = {
       body: "Chrome Reporter, web widget and Android reporter, with session replay, annotation and device info. Zephyr has no built-in capture tool.",
     },
   ],
-  painHeading: "Want to know why so many teams want to move away from Zephyr like you?",
+  painHeading: "What to check before you commit to Zephyr",
   pains: [
     {
       title: "Licensing.",
-      body: "One Capterra reviewer put it plainly: \"You can't do individual licenses… you have to pay for every JIRA user; which is insane,\" describing roughly $15,000 a year for a mid-sized organisation.",
+      body: "Licensing is sized to your Jira instance rather than to your QA team. A hundred Jira seats with ten testers pays $8,172 a year, which is $817 per person who tests.",
     },
     {
-      title: "Which product am I buying?",
+      title: "Work out which Zephyr you are comparing.",
       body: "Squad became Essential. Scale is now sold as Zephyr in Standard and Advanced. Enterprise and QMetry are separate products entirely. Every comparison written before 2026 describes a range that no longer exists.",
     },
     {

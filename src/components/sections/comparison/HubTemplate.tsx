@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Plus, ArrowRight } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import Disclaimer from "@/components/sections/comparison/Disclaimer";
 import LogoScroller from "@/components/sections/LogoScroller";
 import { Heading, BodyText, Button } from "@/components/ui";
 import { hub } from "@/lib/comparisons/hub";
@@ -202,6 +203,8 @@ export default function HubTemplate() {
           ))}
         </div>
       </section>
+
+      <Disclaimer />
 
       <Footer cta={{
         heading: <>{hub.closingHeading}</>,

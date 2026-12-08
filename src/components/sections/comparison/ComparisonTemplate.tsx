@@ -6,6 +6,7 @@ import Link from "next/link";
 import { Layers, Bug, Camera, Gauge, Users, Plus } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import Disclaimer from "@/components/sections/comparison/Disclaimer";
 import LogoScroller from "@/components/sections/LogoScroller";
 import Testimonials from "@/components/sections/Testimonials";
 import { Heading, BodyText, Button } from "@/components/ui";
@@ -262,6 +263,8 @@ export default function ComparisonTemplate({ data }: { data: ComparisonData }) {
           ))}
         </div>
       </section>
+
+      <Disclaimer />
 
       <Footer cta={{
         heading: <>Time to level up</>,
