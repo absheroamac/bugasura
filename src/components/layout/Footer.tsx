@@ -115,11 +115,11 @@ function ComplianceCards() {
   return (
     <ul aria-label="Security and compliance" className="grid grid-cols-2 lg:grid-cols-4 gap-3 mx-3" style={{ listStyle: "none" }}>
       {complianceLabels.map(({ Icon, label }) => (
-        <li key={label} className="flex items-center gap-2 lg:gap-3 px-2.5 py-2.5 lg:px-4" style={{ background: "#FFF6E2", borderRadius: 14 }}>
-          <span className="flex items-center justify-center flex-shrink-0" style={{ width: 32, height: 32, borderRadius: 9, background: "rgba(229,39,39,0.1)", color: "#AC1515" }}>
+        <li key={label} className="flex items-center gap-2 lg:gap-3 px-2.5 py-2.5 lg:px-4" style={{ background: CTA_BG, borderRadius: 14 }}>
+          <span className="flex items-center justify-center flex-shrink-0" style={{ width: 32, height: 32, borderRadius: 9, background: "rgba(255,255,255,0.08)", color: "#ffffff" }}>
             <Icon size={17} strokeWidth={1.8} aria-hidden />
           </span>
-          <span style={{ fontFamily: "'Clash Grotesk', sans-serif", fontWeight: 600, fontSize: "clamp(13px, 1.2vw, 16px)", lineHeight: 1.3, color: "#1A0A00" }}>
+          <span style={{ fontFamily: "'Clash Grotesk', sans-serif", fontWeight: 600, fontSize: "clamp(13px, 1.2vw, 16px)", lineHeight: 1.3, color: "#ffffff" }}>
             {label}
           </span>
         </li>
