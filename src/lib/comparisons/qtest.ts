@@ -30,7 +30,7 @@ export const qtest: ComparisonData = {
   tableHeading: ["See a feature by feature", "comparison of qTest vs Bugasura"],
   tableIntro: "A straight look at what qTest gives you versus what Bugasura gives you.",
   rows: [
-    { label: "Published pricing", bugasura: "Yes. Free platform, custom for enterprise deployment", competitor: "No. Quote only, via a lead form" },
+    { label: "Published pricing", bugasura: "Yes. Free platform, custom for enterprise deployment", competitor: "No. Available on request rather than published" },
     { label: "Indicative cost", bugasura: "$0", competitor: "Third-party estimates of $800 to $1,500 per user per year" },
     { label: "Time to first test case", bugasura: "Sign up and start", competitor: "Demo, scoping and quote cycle" },
     { label: "Free plan", bugasura: "Full platform. Unlimited users, 50 GB", competitor: "None. Trial by request" },
