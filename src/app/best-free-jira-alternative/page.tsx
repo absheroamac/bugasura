@@ -400,7 +400,7 @@ export default function JiraAlternativePage() {
           <div className="cmp-row">
             <div className="cmp-label" style={{ zIndex: 2, padding: "20px 24px", background: "#ffffff", borderBottom: "1px solid rgba(30,30,30,0.08)" }} />
             <div style={{ padding: "20px 24px", background: "rgba(229,39,39,0.07)", borderBottom: "1px solid rgba(229,39,39,0.12)", borderLeft: "1px solid rgba(229,39,39,0.12)" }}>
-              <Image src="/bugasura-logo.avif" alt="Bugasura" width={120} height={22} style={{ height: "22px", width: "auto", display: "block" }} />
+              <Image src="/bugasura-logo.png" alt="Bugasura" width={95} height={22} style={{ height: "22px", width: "auto", display: "block" }} />
             </div>
             <div style={{ padding: "20px 24px", background: "rgba(30,30,30,0.03)", borderBottom: "1px solid rgba(30,30,30,0.08)", borderLeft: "1px solid rgba(30,30,30,0.08)" }}>
               <Image src="/jira-logo.png" alt="Jira" width={60} height={22} style={{ height: "22px", width: "auto", display: "block" }} />

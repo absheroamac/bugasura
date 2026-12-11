@@ -71,7 +71,7 @@ export default function ComparisonTemplate({ data }: { data: ComparisonData }) {
           ) : (
             <div className="hidden lg:flex flex-shrink-0 items-center justify-center" style={{ width: "460px" }}>
               <div style={{ background: "#FFF6E2", borderRadius: "28px", padding: "40px 32px" }} className="flex items-center justify-center gap-5 w-full">
-                <Image src="/bugasura-logo.avif" alt="Bugasura" width={150} height={28} style={{ height: "28px", width: "auto" }} priority />
+                <Image src="/bugasura-logo.png" alt="Bugasura" width={121} height={28} style={{ height: "28px", width: "auto" }} priority />
                 <span style={{ fontFamily: "'Clash Grotesk', sans-serif", fontWeight: 600, fontSize: "13px", letterSpacing: "0.1em", textTransform: "uppercase", color: "rgba(30,30,30,0.45)" }}>vs</span>
                 <span style={{ fontFamily: "'Clash Grotesk', sans-serif", fontWeight: 700, fontSize: "28px", color: "#1E1E1E", letterSpacing: "-0.02em" }}>{c}</span>
               </div>
@@ -203,7 +203,7 @@ export default function ComparisonTemplate({ data }: { data: ComparisonData }) {
             <div className="cmp-row">
               <div className="cmp-label" style={{ zIndex: 2, padding: "20px 24px", background: "#ffffff", borderBottom: "1px solid rgba(30,30,30,0.08)" }} />
               <div style={{ padding: "20px 24px", background: "rgba(229,39,39,0.07)", borderBottom: "1px solid rgba(229,39,39,0.12)", borderLeft: "1px solid rgba(229,39,39,0.12)" }}>
-                <Image src="/bugasura-logo.avif" alt="Bugasura" width={120} height={22} style={{ height: "22px", width: "auto", display: "block" }} />
+                <Image src="/bugasura-logo.png" alt="Bugasura" width={95} height={22} style={{ height: "22px", width: "auto", display: "block" }} />
               </div>
               <div style={{ padding: "20px 24px", background: "rgba(30,30,30,0.03)", borderBottom: "1px solid rgba(30,30,30,0.08)", borderLeft: "1px solid rgba(30,30,30,0.08)", display: "flex", alignItems: "center" }}>
                 <span style={{ fontFamily: "'Clash Grotesk', sans-serif", fontWeight: 700, fontSize: "18px", color: "#1E1E1E" }}>{data.competitorLabel ?? c}</span>
