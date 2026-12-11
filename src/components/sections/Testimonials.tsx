@@ -254,13 +254,11 @@ export default function Testimonials() {
                   >
                     {card.initials}
                   </div>
-                  {/* Photo sits on top; hides itself on error to reveal initials */}
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={card.avatar}
-                    alt={card.name}
-                    className="absolute inset-0 rounded-full object-cover w-full h-full"
-                    onError={(e) => { e.currentTarget.style.display = "none"; }}
+                  {/* Photo as a background: a missing file draws nothing, so the initials stay */}
+                  <div
+                    aria-hidden="true"
+                    className="absolute inset-0 rounded-full bg-cover bg-center"
+                    style={{ backgroundImage: `url(${card.avatar})` }}
                   />
                 </div>
                 <div>
